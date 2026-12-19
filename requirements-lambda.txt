@@ -1,2 +1,2 @@
-boto3==1.43.114
-pydantic==2.14.1
+boto3==1.45.1
+pydantic==2.14.4
